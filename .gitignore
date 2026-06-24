@@ -1,0 +1,36 @@
+# Secrets — NEVER commit. Tokens load from env / a local accounts file only.
+.env
+.env.*
+!.env.example
+*accounts*.json
+*.pem
+*.key
+
+# Engram persistent memory (sqlite stores live under ~/.engram or *.db)
+*.db
+*.sqlite
+*.sqlite3
+.engram/
+
+# Logs
+*.log
+slack_app.log
+logs/
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
