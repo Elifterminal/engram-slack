@@ -1,0 +1,15 @@
+# Engram + Slack bot — runtime deps. Deliberately tiny.
+numpy>=1.26
+
+# MCP server (engram/mcp_server.py) — exposes memory as MCP tools over stdio.
+mcp>=1.0
+
+# Slack bot (slack_app.py) — Bolt over Socket Mode (no inbound URL needed).
+slack-bolt>=1.18
+
+# Dev / test only:
+pytest>=8
+
+# Local cognition backend (engram/llm/local_provider.py) needs NO Python deps —
+# it talks to a local Ollama server over plain urllib (127.0.0.1:11434). Install
+# Ollama separately and `ollama pull qwen2.5:3b`. No cloud API, no card.
